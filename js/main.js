@@ -41,14 +41,16 @@
 
 
     // Facts counter
-    $('[data-toggle="counter-up"]').counterUp({
-        delay: 10,
-        time: 2000
-    });
+    if ($.fn.counterUp) {
+        $('[data-toggle="counter-up"]').counterUp({
+            delay: 10,
+            time: 2000
+        });
+    }
 
 
     // Header carousel
-    $(".header-carousel").owlCarousel({
+    if ($.fn.owlCarousel) $(".header-carousel").owlCarousel({
         autoplay: true,
         smartSpeed: 1500,
         loop: true,
@@ -60,7 +62,7 @@
 
 
     // Testimonials carousel
-    $(".testimonial-carousel").owlCarousel({
+    if ($.fn.owlCarousel) $(".testimonial-carousel").owlCarousel({
         autoplay: true,
         smartSpeed: 1000,
         center: true,
@@ -83,22 +85,26 @@
 
 
     // Portfolio isotope and filter
-    var portfolioIsotope = $('.portfolio-container').isotope({
-        itemSelector: '.portfolio-item',
-        layoutMode: 'fitRows'
-    });
-    $('#portfolio-flters li').on('click', function () {
-        $("#portfolio-flters li").removeClass('active');
-        $(this).addClass('active');
+    if ($.fn.isotope) {
+        var portfolioIsotope = $('.portfolio-container').isotope({
+            itemSelector: '.portfolio-item',
+            layoutMode: 'fitRows'
+        });
+        $('#portfolio-flters li').on('click', function () {
+            $("#portfolio-flters li").removeClass('active');
+            $(this).addClass('active');
 
-        portfolioIsotope.isotope({filter: $(this).data('filter')});
-    });
+            portfolioIsotope.isotope({filter: $(this).data('filter')});
+        });
+    }
     
 })(jQuery);
 
+// Custom cursor (only exists on the home page)
 const cursor = document.querySelector('.custom-cursor');
-  const cards = document.querySelectorAll('.service-hover');
+const cards = document.querySelectorAll('.service-hover');
 
+if (cursor) {
   document.addEventListener('mousemove', (e) => {
     cursor.style.left = e.clientX + 'px';
     cursor.style.top = e.clientY + 'px';
@@ -112,7 +118,4 @@ const cursor = document.querySelector('.custom-cursor');
       cursor.style.transform = 'translate(-50%, -50%) scale(0)';
     });
   });
-
-
-
-
+}
