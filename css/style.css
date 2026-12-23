@@ -822,7 +822,6 @@ a {
 img {
   height: auto !important;
 }
-*/
 
 /*--------------------------------------------------------------
 # Resume Section
@@ -1159,6 +1158,7 @@ img {
   align-items: center;
   justify-content: center;
   position: relative;
+  overflow: hidden;
 }
 
 .product-image i {
@@ -1645,4 +1645,46 @@ img {
 
 .mobile-cart-btn .badge {
   font-size: 0.7rem;
+}
+
+/* Link buttons: keep the label white (the global "a" colour is the same green) */
+a.btn.btn-primary {
+  color: #ffffff !important;
+}
+
+/* Keep logo, company name and menu button on one row on small screens */
+@media (max-width: 991.98px) {
+  .navbar .navbar-brand {
+    flex: 1 1 0;
+    min-width: 0;
+    margin-right: 0;
+    white-space: normal;
+  }
+
+  .navbar .navbar-brand h3,
+  .navbar .navbar-brand h4 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .navbar .navbar-brand img {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .navbar .navbar-brand {
+    padding-left: 0.75rem !important;
+    padding-right: 0 !important;
+  }
+
+  .navbar .navbar-brand h3,
+  .navbar .navbar-brand h4 {
+    font-size: 1rem !important;
+  }
+
+  .navbar-toggler {
+    margin-right: 0.75rem !important;
+  }
 }

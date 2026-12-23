@@ -8,7 +8,7 @@
     <meta content="" name="description" />
 
     <!-- Favicon -->
-    <link href="img/favicon.ico" rel="icon" />
+    <link href="img/favicon.png" rel="icon" />
 
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -30,8 +30,6 @@
 
     <!-- Libraries Stylesheet -->
     <link href="lib/animate/animate.min.css" rel="stylesheet" />
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
 
     <!-- Customized Bootstrap Stylesheet -->
     <link
@@ -47,6 +45,11 @@
         background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),
           url("./img/aluminium-scrap.jpg") center center no-repeat;
         background-size: cover;
+      }
+
+      .product-image img {
+        height: 100% !important;
+        object-fit: cover;
       }
     </style>
   </head>
@@ -71,7 +74,7 @@
         style="width: 3rem; height: 3rem"
         role="status"
       >
-        <span class="sr-only">Loading...</span>
+        <span class="visually-hidden">Loading...</span>
       </div>
     </div>
     <!-- Spinner End -->
@@ -100,7 +103,7 @@
           <a href="./index.html#home" class="nav-item nav-link active">Home</a>
           <a href="./index.html#about_us" class="nav-item nav-link">About</a>
 
-          <a href="./index.html#products" class="nav-item nav-link">Products</a>
+          <a href="./index.html#services" class="nav-item nav-link">Products</a>
           <a href="./index.html#case_study" class="nav-item nav-link"
             >Case Study</a
           >
@@ -152,17 +155,20 @@
         <div class="col-md-6 col-lg-3">
           <div class="card product-card shadow-sm h-100">
             <div class="product-image">
-              <img
+              <img loading="lazy"
                 src="./img/aluminium-scrap/aluminium-ubc-cane-scrape.jpg"
                 class="card-img-top"
-                alt="Idli Rice"
+                alt="Aluminium UBC Scrap"
               />
             </div>
             <div class="card-body d-flex flex-column">
               <h5 class="product-name">Aluminium UBC Scrap (TALDON)</h5>
               <p class="product-description">
-                oISRI Code: TALDON (Used Beverage Cans Scrap) oPurity: 98% – 99%
-                Al oMoisture Content: ≤ 1% oContamination: Free from dirt, oil,
+                ISRI Code: TALDON (Used Beverage Cans Scrap)<br />
+                Purity: 98% – 99%
+                Al<br />
+                Moisture Content: ≤ 1%<br />
+                Contamination: Free from dirt, oil,
                 liquid residues, and non-aluminium materials
               </p>
 
@@ -180,7 +186,7 @@
               <div
                 class="mt-auto d-flex justify-content-between align-items-center"
               >
-                <button class="btn btn-add-to-cart" data-id="al_2">
+                <button class="btn btn-add-to-cart" data-id="al_1">
                   <i class="fas fa-shopping-cart me-1"></i> Get a Quote
                 </button>
               </div>
@@ -192,18 +198,20 @@
         <div class="col-md-6 col-lg-3">
           <div class="card product-card shadow-sm h-100">
             <div class="product-image">
-              <img
+              <img loading="lazy"
                 src="./img/aluminium-scrap/talon-new-pure-aluminum-wire-and-cable-scrap-376730829-9lkil.jpg"
                 class="card-img-top"
-                alt="Idli Rice"
+                alt="Aluminium Wire Scrap"
               />
             </div>
             <div class="card-body d-flex flex-column">
               <h5 class="product-name">Aluminium Wire Scrap (TALON)</h5>
               <p class="product-description">
-                oISRI Code: (Commonly referred as TALON or custom depending on
-                grade) oPurity: Typically 95% – 99% Al oMoisture Content: ≤ 1%
-                oContamination: Free from excessive oil, grease, and
+                ISRI Code: (Commonly referred as TALON or custom depending on
+                grade)<br />
+                Purity: Typically 95% – 99% Al<br />
+                Moisture Content: ≤ 1%<br />
+                Contamination: Free from excessive oil, grease, and
                 non-metallic impurities
               </p>
 
@@ -221,7 +229,7 @@
               <div
                 class="mt-auto d-flex justify-content-between align-items-center"
               >
-                <button class="btn btn-add-to-cart" data-id="1122">
+                <button class="btn btn-add-to-cart" data-id="al_2">
                   <i class="fas fa-shopping-cart me-1"></i> Get a Quote
                 </button>
               </div>
@@ -252,12 +260,12 @@
 
           <div class="col-lg-3 col-md-6">
             <h5 class="text-white mb-4">Quick Links</h5>
-            <a class="btn btn-link" href="#about_us">About</a>
-            <a class="btn btn-link" href="#services">Products</a>
-            <a class="btn btn-link" href="#case_study">Case Study</a>
-            <a class="btn btn-link" href="#our_team">Team</a>
-            <a class="btn btn-link" href="#certificate">Certification</a>
-            <a class="btn btn-link" href="#contact_us">Contact Us</a>
+            <a class="btn btn-link" href="./index.html#about_us">About</a>
+            <a class="btn btn-link" href="./index.html#services">Products</a>
+            <a class="btn btn-link" href="./index.html#case_study">Case Study</a>
+            <a class="btn btn-link" href="./index.html#our_team">Team</a>
+            <a class="btn btn-link" href="./index.html#certificate">Certification</a>
+            <a class="btn btn-link" href="./index.html#contact_us">Contact Us</a>
           </div>
 
           <div class="col-lg-3 col-md-6">
@@ -277,7 +285,7 @@
               <i class="fa fa-phone-alt me-3 text-white"></i>
               <a
                 class="text-white text-decoration-none"
-                href="tel:91 7208600363"
+                href="tel:+919619445583"
                 >+91 96194 45583</a
               >
             </p>
@@ -295,8 +303,7 @@
               <i class="fab fa-linkedin me-3 text-white"></i>
               <a
                 class="text-white text-decoration-none"
-                href="https://www.linkedin.com/company/minercom-trade-and-export-llp/?viewAsMember=true
-"
+                href="https://www.linkedin.com/company/minercom-trade-and-export-llp/?viewAsMember=true"
                 target="_blank"
               >
                 LinkedIn
@@ -330,14 +337,9 @@
 
     <!-- JavaScript Libraries -->
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <script src="lib/wow/wow.min.js"></script>
     <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/counterup/counterup.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/isotope/isotope.pkgd.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>

@@ -28,12 +28,15 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
-  // Override localStorage.setItem to catch immediate changes
-  const originalSetItem = localStorage.setItem;
-  localStorage.setItem = function(key, value) {
+  // Clean up the stray "setItem" entry that an older version of this file stored
+  localStorage.removeItem('setItem');
+
+  // Catch cart changes made in this tab. This must be patched on the prototype:
+  // assigning to localStorage.setItem only creates a stored item called "setItem".
+  const originalSetItem = Storage.prototype.setItem;
+  Storage.prototype.setItem = function (key, value) {
     originalSetItem.apply(this, arguments);
     if (key === 'minercom_cart') {
-      // Use setTimeout to ensure the update happens after the storage is actually set
       setTimeout(updateMobileCartCount, 0);
     }
   };
